@@ -995,6 +995,10 @@ public class DetalleFragment extends Fragment {
                     public void onExito(OfertaNegociacion resultado) {
                         mostrarSnackbar(getString(R.string.detalle_oferta_enviada,
                                 FormatoUtils.precio(monto), publicacion.getVendedor().getNombre()));
+                        // se vuelve a pintar "Mis interacciones" para que la oferta nueva se vea al instante
+                        if (grupoMisInteracciones != null) {
+                            mostrarInteracciones(publicacion);
+                        }
                     }
 
                     @Override
