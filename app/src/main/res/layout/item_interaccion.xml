@@ -23,8 +23,8 @@
 
     <ImageView
         android:id="@+id/iconoInteraccion"
-        android:layout_width="20dp"
-        android:layout_height="20dp"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
         android:layout_marginTop="2dp"
         android:contentDescription="@null"
         android:src="@drawable/ic_preguntar"
@@ -42,7 +42,7 @@
             android:id="@+id/textoInteraccion"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textAppearance="?attr/textAppearanceBodyMedium"
+            android:textAppearance="?attr/textAppearanceBodyLarge"
             tools:text="¿Todavía tenés la caja original?"
             tools:ignore="HardcodedText,SpUsage" />
 
@@ -52,7 +52,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="2dp"
-            android:textAppearance="?attr/textAppearanceBodySmall"
+            android:textAppearance="?attr/textAppearanceBodyMedium"
             android:textColor="?attr/colorOnSurfaceVariant"
             tools:text="Nicolás P. · hace 2 h" />
     </LinearLayout>

@@ -86,7 +86,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
                         android:gravity="center"
-                        android:textAppearance="?attr/textAppearanceLabelMedium"
+                        android:textAppearance="?attr/textAppearanceLabelLarge"
                         android:textColor="?attr/colorOnSurfaceVariant"
                         android:visibility="gone"
                         tools:text="1 de 3"
@@ -98,7 +98,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginHorizontal="@dimen/espaciado_pantalla"
                         android:layout_marginTop="@dimen/espaciado_mediano"
-                        android:textAppearance="?attr/textAppearanceTitleLarge"
+                        android:textAppearance="?attr/textAppearanceHeadlineSmall"
                         tools:text="Notebook Lenovo IdeaPad 15" />
 
                     <TextView
@@ -107,7 +107,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginHorizontal="@dimen/espaciado_pantalla"
                         android:layout_marginTop="4dp"
-                        android:textAppearance="?attr/textAppearanceHeadlineSmall"
+                        android:textAppearance="?attr/textAppearanceHeadlineMedium"
                         android:textColor="?attr/colorPrimary"
                         tools:text="$ 480.000" />
 
@@ -129,8 +129,8 @@
                             android:layout_marginEnd="@dimen/espaciado_chico"
                             android:background="@drawable/bg_estado_publicacion"
                             android:paddingHorizontal="@dimen/espaciado_chico"
-                            android:paddingVertical="4dp"
-                            android:textAppearance="?attr/textAppearanceLabelSmall"
+                            android:paddingVertical="6dp"
+                            android:textAppearance="?attr/textAppearanceLabelLarge"
                             android:textColor="?attr/colorOnErrorContainer"
                             android:visibility="gone"
                             tools:text="Pausada"
@@ -142,8 +142,8 @@
                             android:layout_height="wrap_content"
                             android:background="@drawable/bg_estado_articulo"
                             android:paddingHorizontal="@dimen/espaciado_chico"
-                            android:paddingVertical="4dp"
-                            android:textAppearance="?attr/textAppearanceLabelSmall"
+                            android:paddingVertical="6dp"
+                            android:textAppearance="?attr/textAppearanceLabelLarge"
                             android:textColor="?attr/colorOnSecondaryContainer"
                             tools:text="Usado" />
 
@@ -152,7 +152,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginStart="@dimen/espaciado_chico"
-                            android:textAppearance="?attr/textAppearanceBodyMedium"
+                            android:textAppearance="?attr/textAppearanceBodyLarge"
                             android:textColor="?attr/colorOnSurfaceVariant"
                             tools:text="Tecnología" />
                     </LinearLayout>
@@ -164,7 +164,7 @@
                         android:layout_marginHorizontal="@dimen/espaciado_pantalla"
                         android:layout_marginTop="@dimen/espaciado_chico"
                         android:drawablePadding="4dp"
-                        android:textAppearance="?attr/textAppearanceBodySmall"
+                        android:textAppearance="?attr/textAppearanceBodyMedium"
                         android:textColor="?attr/colorOnSurfaceVariant"
                         app:drawableStartCompat="@drawable/ic_zona"
                         tools:text="Caballito · hace 5 h" />
@@ -178,7 +178,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginHorizontal="@dimen/espaciado_pantalla"
                         android:layout_marginTop="4dp"
-                        android:textAppearance="?attr/textAppearanceBodySmall"
+                        android:textAppearance="?attr/textAppearanceBodyMedium"
                         android:textColor="?attr/colorOnSurfaceVariant"
                         tools:text="Publicado el 5 de septiembre de 2026" />
 
@@ -194,7 +194,7 @@
                         android:layout_marginHorizontal="@dimen/espaciado_pantalla"
                         android:layout_marginTop="@dimen/espaciado_pantalla"
                         android:text="@string/detalle_descripcion_titulo"
-                        android:textAppearance="?attr/textAppearanceTitleSmall" />
+                        android:textAppearance="?attr/textAppearanceTitleMedium" />
 
                     <TextView
                         android:id="@+id/descripcionDetalle"
@@ -202,7 +202,8 @@
                         android:layout_height="wrap_content"
                         android:layout_marginHorizontal="@dimen/espaciado_pantalla"
                         android:layout_marginTop="@dimen/espaciado_chico"
-                        android:textAppearance="?attr/textAppearanceBodyMedium"
+                        android:lineSpacingExtra="4dp"
+                        android:textAppearance="?attr/textAppearanceBodyLarge"
                         tools:text="Batería al 89%, funda y cargador original incluidos. Sin detalles en pantalla." />
 
                     <!-- Lo que el interesado ya le mandó al vendedor: sus preguntas y su
@@ -255,7 +256,7 @@
                             android:layout_marginHorizontal="@dimen/espaciado_pantalla"
                             android:layout_marginTop="@dimen/espaciado_pantalla"
                             android:text="@string/detalle_punto_entrega_titulo"
-                            android:textAppearance="?attr/textAppearanceTitleSmall" />
+                            android:textAppearance="?attr/textAppearanceTitleMedium" />
 
                         <!-- Solo una de las dos vistas siguientes está visible por vez. -->
                         <TextView
@@ -264,7 +265,7 @@
                             android:layout_height="wrap_content"
                             android:layout_marginHorizontal="@dimen/espaciado_pantalla"
                             android:layout_marginTop="@dimen/espaciado_chico"
-                            android:textAppearance="?attr/textAppearanceBodyMedium"
+                            android:textAppearance="?attr/textAppearanceBodyLarge"
                             android:textColor="?attr/colorOnSurfaceVariant"
                             android:visibility="gone"
                             tools:text="La dirección exacta se muestra cuando el vendedor acepta tu oferta" />
@@ -276,7 +277,7 @@
                             android:layout_marginHorizontal="@dimen/espaciado_pantalla"
                             android:layout_marginTop="@dimen/espaciado_chico"
                             android:drawablePadding="4dp"
-                            android:textAppearance="?attr/textAppearanceBodyMedium"
+                            android:textAppearance="?attr/textAppearanceBodyLarge"
                             android:visibility="gone"
                             app:drawableStartCompat="@drawable/ic_zona"
                             tools:text="Av. 9 de Julio 1000, CABA"
@@ -307,11 +308,14 @@
                         android:layout_marginHorizontal="@dimen/espaciado_pantalla"
                         android:layout_marginTop="@dimen/espaciado_pantalla"
                         android:text="@string/detalle_vendedor_titulo"
-                        android:textAppearance="?attr/textAppearanceTitleSmall" />
+                        android:textAppearance="?attr/textAppearanceTitleMedium" />
 
                     <!-- Tarjeta del vendedor: avatar con iniciales, reputación, antigüedad
                          y acceso al perfil público. Toda la tarjeta y el botón navegan
-                         al perfil. -->
+                         al perfil. El botón va debajo de los textos y no al costado:
+                         con la tipografía más grande, en pantallas angostas le dejaba
+                         tan poco ancho a la columna de texto que "Sin calificaciones
+                         todavía" se cortaba a mitad de palabra. -->
                     <com.google.android.material.card.MaterialCardView
                         android:id="@+id/tarjetaVendedor"
                         style="@style/Widget.Material3.CardView.Outlined"
@@ -337,9 +341,8 @@
                                 android:background="@drawable/bg_avatar_vendedor"
                                 android:contentDescription="@string/vendedor_avatar_descripcion"
                                 android:gravity="center"
-                                android:textAppearance="?attr/textAppearanceTitleMedium"
+                                android:textAppearance="?attr/textAppearanceTitleLarge"
                                 android:textColor="?attr/colorOnPrimaryContainer"
-                                app:layout_constraintBottom_toBottomOf="parent"
                                 app:layout_constraintStart_toStartOf="parent"
                                 app:layout_constraintTop_toTopOf="parent"
                                 tools:text="MG" />
@@ -351,8 +354,8 @@
                                 android:layout_marginStart="@dimen/espaciado_mediano"
                                 android:ellipsize="end"
                                 android:maxLines="1"
-                                android:textAppearance="?attr/textAppearanceTitleMedium"
-                                app:layout_constraintEnd_toStartOf="@id/botonVerPerfil"
+                                android:textAppearance="?attr/textAppearanceTitleLarge"
+                                app:layout_constraintEnd_toEndOf="parent"
                                 app:layout_constraintStart_toEndOf="@id/inicialesVendedor"
                                 app:layout_constraintTop_toTopOf="parent"
                                 tools:text="Martina G." />
@@ -366,9 +369,9 @@
                                 android:layout_marginStart="@dimen/espaciado_mediano"
                                 android:layout_marginTop="2dp"
                                 android:drawablePadding="4dp"
-                                android:textAppearance="?attr/textAppearanceBodyMedium"
+                                android:textAppearance="?attr/textAppearanceBodyLarge"
                                 app:drawableStartCompat="@drawable/ic_estrella"
-                                app:layout_constraintEnd_toStartOf="@id/botonVerPerfil"
+                                app:layout_constraintEnd_toEndOf="parent"
                                 app:layout_constraintStart_toEndOf="@id/inicialesVendedor"
                                 app:layout_constraintTop_toBottomOf="@id/nombreVendedorDetalle"
                                 tools:text="4,8 · 23 ventas" />
@@ -379,9 +382,9 @@
                                 android:layout_height="wrap_content"
                                 android:layout_marginStart="@dimen/espaciado_mediano"
                                 android:layout_marginTop="2dp"
-                                android:textAppearance="?attr/textAppearanceBodySmall"
+                                android:textAppearance="?attr/textAppearanceBodyMedium"
                                 android:textColor="?attr/colorOnSurfaceVariant"
-                                app:layout_constraintEnd_toStartOf="@id/botonVerPerfil"
+                                app:layout_constraintEnd_toEndOf="parent"
                                 app:layout_constraintStart_toEndOf="@id/inicialesVendedor"
                                 app:layout_constraintTop_toBottomOf="@id/reputacionVendedorDetalle"
                                 tools:text="En Ronda desde julio de 2024" />
@@ -391,12 +394,12 @@
                                 style="@style/Widget.Material3.Button.TextButton.Icon"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
+                                android:layout_marginTop="4dp"
                                 android:text="@string/detalle_ver_perfil"
                                 app:icon="@drawable/ic_flecha_derecha"
                                 app:iconGravity="textEnd"
-                                app:layout_constraintBottom_toBottomOf="parent"
                                 app:layout_constraintEnd_toEndOf="parent"
-                                app:layout_constraintTop_toTopOf="parent" />
+                                app:layout_constraintTop_toBottomOf="@id/miembroDesdeVendedorDetalle" />
                         </androidx.constraintlayout.widget.ConstraintLayout>
                     </com.google.android.material.card.MaterialCardView>
 
@@ -467,7 +470,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="@dimen/espaciado_chico"
                 android:gravity="center"
-                android:textAppearance="?attr/textAppearanceBodyMedium"
+                android:textAppearance="?attr/textAppearanceBodyLarge"
                 android:textColor="?attr/colorOnSurfaceVariant"
                 android:visibility="gone"
                 tools:text="Esta es tu publicación"
